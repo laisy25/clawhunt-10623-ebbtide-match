@@ -40,7 +40,7 @@ node tools/serve.mjs --port 4173
 
 ```bash
 npm test                 # 27 项 Node 测试（node:test，无依赖）
-npm run test:browser     # 31 项 Chrome/Edge headless 端到端检查
+npm run test:browser     # 31 项无头浏览器检查（脚本查找 Chrome/Edge；本环境实测 Chrome 159）
 npm run verify           # 测试 + 浏览器 + 干净副本复验，写 evidence/
 ```
 
