@@ -1,0 +1,16 @@
+{
+  "name": "ebbtide-match",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EBBTIDE / 落潮连线 — hard-difficulty Lianliankan bid-stage slice (original synthetic, AI-made)",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/board.test.mjs tests/pathfinder.test.mjs tests/game.test.mjs",
+    "test:browser": "node tools/browser-check.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

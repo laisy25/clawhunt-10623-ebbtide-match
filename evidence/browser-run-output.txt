@@ -1,0 +1,33 @@
+PASS  本地静态服务器可访问 — port 50499
+PASS  初始进入显示菜单并生成预览牌局 — overlay=menu, status=paused, preview=true, tiles=72
+PASS  菜单为模态对话框且含种子/随机/每日入口 — {"title":"落潮连线","overlayTitle":"落潮连线","role":"dialog","ariaModal":"true","focusInside":true,"seedForm":true,"random":true,"daily":true}
+PASS  非法种子被拒绝并给出提示 — {"msg":"种子只能包含字母、数字、空格和 _ . : - @ +","overlay":"menu"}
+PASS  自定义种子开局成功: 8x9 / 72 枚 / 36 对 — seed=e2e-001, width=8, height=9, tiles=72
+PASS  18 种图案各 4 枚 — {"star":4,"coral":4,"fish":4,"knot":4,"bottle":4,"sail":4,"compass":4,"whale":4,"lantern":4,"wave":4,"pearl":4,"bell":4,"crab":4,"anchor":4,"gull":4,"shell":4,"lighthouse":4,"buoy":4}
+PASS  DOM 渲染 72 个可聚焦牌按钮、尺寸与视口正确 — {"buttons":72,"icons":72,"allLabels":true,"boardW":640,"boardH":704,"inViewport":true,"scrollW":1440,"scrollH":900,"innerW":1440,"innerH":900}
+PASS  运行时只请求同源资源（无外网/无 CDN） — []
+PASS  点击选中一张牌 — selected=0
+PASS  再次点击取消选择 — selected=null
+PASS  方向键在牌间移动焦点 — {"col":"1","row":"0","tag":"BUTTON"}
+PASS  Esc 取消当前选择 — selected=null
+PASS  提示消耗 1 次并显示路径 — hintsLeft=2
+PASS  提示路径绘制在棋盘上
+PASS  提示的一对牌可删除并计分 — tiles=70, pairs=1, score=100, hint=false
+PASS  重排消耗 1 次、扣 20 分、清空连击 — shufflesLeft=1, score=80, combo=0
+PASS  重排改变布局并保留图案计数
+PASS  重排后仍有合法配对 — moves=14
+PASS  暂停进入模态并冻结状态 — status=paused
+PASS  暂停期间倒计时不流逝 — 298955 -> 298955
+PASS  恢复后回到可玩状态 — status=playing
+PASS  刷新后从本地存档恢复为暂停并回到菜单 — overlay=menu, status=paused, seed=e2e-001, tiles=70, score=80
+PASS  菜单提供“继续上局”
+PASS  继续后恢复对局 — tiles=70
+PASS  按解证书自动通关：36 对、连击、时间奖励 — status=won, pairs=36, combo=6, score=22492, expected=22492, auto={"ok":true,"status":"won","event":"win","score":22492}
+PASS  胜利结算浮层正确并清除未完成存档 — {"title":"潮平岸阔","save":false,"again":true}
+PASS  每日挑战使用本地日期种子 — daily-2026-12-30
+PASS  同一每日种子牌局逐字节一致
+PASS  1280×720 无整页滚动且棋盘完整在视口内 — {"innerW":1280,"innerH":720,"scrollW":1280,"scrollH":720,"boardW":500,"boardH":550,"inViewport":true,"buttons":72}
+PASS  390×844 无横向溢出、牌面可点 — {"innerW":390,"scrollW":390,"boardW":350,"boardLeft":20,"boardRight":370,"tileW":33,"buttons":72}
+PASS  页面无未捕获异常/console.error — []
+
+31/31 checks passed.

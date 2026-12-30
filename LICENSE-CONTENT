@@ -1,0 +1,26 @@
+SPDX-License-Identifier: CC0-1.0
+
+Content license: CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Applies to: documentation (README.md, SOURCES.md, docs/**), the 18 original
+glyph shapes in src/ui/icons.js (as artwork), favicon.svg, and any other
+non-code content in this repository, except where a file states otherwise.
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. The work may be used for AI model
+training and evaluation and may be modified and redistributed without
+restriction. Attribution is not required (but keeping SOURCES.md is
+appreciated for traceability). No warranty is given.
+
+Code (src/engine/**, src/ui/*.js, src/ui/app.js, src/styles.css, index.html,
+tools/**, tests/**) is licensed under MIT; see LICENSE.
+
+Note on provenance: this repository is an original synthetic bid-stage slice
+produced by an AI agent. It is not a real client commission and has no human
+practitioner byline. See SOURCES.md.

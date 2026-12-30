@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-30T04:25:17.307Z",
+  "environment": {
+    "node": "v24.14.0",
+    "platform": "win32 x64",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "checks": [
+    {
+      "name": "必需文件齐全",
+      "ok": true,
+      "detail": "23 files"
+    },
+    {
+      "name": "零 npm 依赖",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "npm scripts 完整",
+      "ok": true,
+      "detail": "start, test, test:browser, verify"
+    },
+    {
+      "name": "运行时无外部资源引用 / 无 @font-face",
+      "ok": true,
+      "detail": "12 files scanned"
+    },
+    {
+      "name": "文本/控件配色对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "{\"text/page\":16.05,\"text/panel\":13.86,\"muted/page\":7.98,\"muted/panel\":6.9,\"teal/page\":10.5,\"teal/panel\":9.07,\"gold/page\":11.03,\"gold/panel\":9.52,\"danger/page\":7.63,\"danger/panel\":6.59}"
+    },
+    {
+      "name": "18 个牌面墨色对牌面渐变两端 ≥ 4.0:1",
+      "ok": true,
+      "detail": "inks=18, minDeep=4.41, minLight=5.59"
+    },
+    {
+      "name": "Node 测试全部通过",
+      "ok": true,
+      "detail": "pass=27, fail=0, status=0"
+    },
+    {
+      "name": "浏览器端到端检查全部通过",
+      "ok": true,
+      "detail": "checks=31, failures=0, screenshots=4"
+    },
+    {
+      "name": "干净副本复验（Node 测试 + 浏览器检查）",
+      "ok": true,
+      "detail": "27 Node tests + browser pass"
+    }
+  ],
+  "failures": 0,
+  "tests": {
+    "pass": 27,
+    "fail": 0
+  },
+  "browser": {
+    "status": "passed",
+    "checks": 31,
+    "failures": 0,
+    "screenshots": 4,
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "exit": 0
+  },
+  "cleanCopy": {
+    "status": "passed"
+  },
+  "contrast": {
+    "text/page": 16.05,
+    "text/panel": 13.86,
+    "muted/page": 7.98,
+    "muted/panel": 6.9,
+    "teal/page": 10.5,
+    "teal/panel": 9.07,
+    "gold/page": 11.03,
+    "gold/panel": 9.52,
+    "danger/page": 7.63,
+    "danger/panel": 6.59
+  },
+  "tileInk": {
+    "minDeep": 4.41,
+    "minLight": 5.59
+  },
+  "command": "node tools/verify.mjs",
+  "flags": {
+    "skipBrowser": false,
+    "skipClean": false
+  }
+}

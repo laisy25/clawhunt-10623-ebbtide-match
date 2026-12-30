@@ -1,0 +1,169 @@
+{
+  "startedAt": "2026-12-30T04:25:05.691Z",
+  "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "checks": [
+    {
+      "name": "本地静态服务器可访问",
+      "ok": true,
+      "detail": "port 50499"
+    },
+    {
+      "name": "初始进入显示菜单并生成预览牌局",
+      "ok": true,
+      "detail": "overlay=menu, status=paused, preview=true, tiles=72"
+    },
+    {
+      "name": "菜单为模态对话框且含种子/随机/每日入口",
+      "ok": true,
+      "detail": "{\"title\":\"落潮连线\",\"overlayTitle\":\"落潮连线\",\"role\":\"dialog\",\"ariaModal\":\"true\",\"focusInside\":true,\"seedForm\":true,\"random\":true,\"daily\":true}"
+    },
+    {
+      "name": "非法种子被拒绝并给出提示",
+      "ok": true,
+      "detail": "{\"msg\":\"种子只能包含字母、数字、空格和 _ . : - @ +\",\"overlay\":\"menu\"}"
+    },
+    {
+      "name": "自定义种子开局成功: 8x9 / 72 枚 / 36 对",
+      "ok": true,
+      "detail": "seed=e2e-001, width=8, height=9, tiles=72"
+    },
+    {
+      "name": "18 种图案各 4 枚",
+      "ok": true,
+      "detail": "{\"star\":4,\"coral\":4,\"fish\":4,\"knot\":4,\"bottle\":4,\"sail\":4,\"compass\":4,\"whale\":4,\"lantern\":4,\"wave\":4,\"pearl\":4,\"bell\":4,\"crab\":4,\"anchor\":4,\"gull\":4,\"shell\":4,\"lighthouse\":4,\"buoy\":4}"
+    },
+    {
+      "name": "DOM 渲染 72 个可聚焦牌按钮、尺寸与视口正确",
+      "ok": true,
+      "detail": "{\"buttons\":72,\"icons\":72,\"allLabels\":true,\"boardW\":640,\"boardH\":704,\"inViewport\":true,\"scrollW\":1440,\"scrollH\":900,\"innerW\":1440,\"innerH\":900}"
+    },
+    {
+      "name": "运行时只请求同源资源（无外网/无 CDN）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "点击选中一张牌",
+      "ok": true,
+      "detail": "selected=0"
+    },
+    {
+      "name": "再次点击取消选择",
+      "ok": true,
+      "detail": "selected=null"
+    },
+    {
+      "name": "方向键在牌间移动焦点",
+      "ok": true,
+      "detail": "{\"col\":\"1\",\"row\":\"0\",\"tag\":\"BUTTON\"}"
+    },
+    {
+      "name": "Esc 取消当前选择",
+      "ok": true,
+      "detail": "selected=null"
+    },
+    {
+      "name": "提示消耗 1 次并显示路径",
+      "ok": true,
+      "detail": "hintsLeft=2"
+    },
+    {
+      "name": "提示路径绘制在棋盘上",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "提示的一对牌可删除并计分",
+      "ok": true,
+      "detail": "tiles=70, pairs=1, score=100, hint=false"
+    },
+    {
+      "name": "重排消耗 1 次、扣 20 分、清空连击",
+      "ok": true,
+      "detail": "shufflesLeft=1, score=80, combo=0"
+    },
+    {
+      "name": "重排改变布局并保留图案计数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重排后仍有合法配对",
+      "ok": true,
+      "detail": "moves=14"
+    },
+    {
+      "name": "暂停进入模态并冻结状态",
+      "ok": true,
+      "detail": "status=paused"
+    },
+    {
+      "name": "暂停期间倒计时不流逝",
+      "ok": true,
+      "detail": "298955 -> 298955"
+    },
+    {
+      "name": "恢复后回到可玩状态",
+      "ok": true,
+      "detail": "status=playing"
+    },
+    {
+      "name": "刷新后从本地存档恢复为暂停并回到菜单",
+      "ok": true,
+      "detail": "overlay=menu, status=paused, seed=e2e-001, tiles=70, score=80"
+    },
+    {
+      "name": "菜单提供“继续上局”",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "继续后恢复对局",
+      "ok": true,
+      "detail": "tiles=70"
+    },
+    {
+      "name": "按解证书自动通关：36 对、连击、时间奖励",
+      "ok": true,
+      "detail": "status=won, pairs=36, combo=6, score=22492, expected=22492, auto={\"ok\":true,\"status\":\"won\",\"event\":\"win\",\"score\":22492}"
+    },
+    {
+      "name": "胜利结算浮层正确并清除未完成存档",
+      "ok": true,
+      "detail": "{\"title\":\"潮平岸阔\",\"save\":false,\"again\":true}"
+    },
+    {
+      "name": "每日挑战使用本地日期种子",
+      "ok": true,
+      "detail": "daily-2026-12-30"
+    },
+    {
+      "name": "同一每日种子牌局逐字节一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720 无整页滚动且棋盘完整在视口内",
+      "ok": true,
+      "detail": "{\"innerW\":1280,\"innerH\":720,\"scrollW\":1280,\"scrollH\":720,\"boardW\":500,\"boardH\":550,\"inViewport\":true,\"buttons\":72}"
+    },
+    {
+      "name": "390×844 无横向溢出、牌面可点",
+      "ok": true,
+      "detail": "{\"innerW\":390,\"scrollW\":390,\"boardW\":350,\"boardLeft\":20,\"boardRight\":370,\"tileW\":33,\"buttons\":72}"
+    },
+    {
+      "name": "页面无未捕获异常/console.error",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "failures": 0,
+  "screenshots": [
+    "evidence/screens/01-menu-1440.png",
+    "evidence/screens/02-board-1440.png",
+    "evidence/screens/03-win-1440.png",
+    "evidence/screens/04-board-390.png"
+  ],
+  "consoleErrors": []
+}

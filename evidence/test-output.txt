@@ -1,0 +1,35 @@
+✔ initial board is 8x9, 72 tiles, 18 faces x 4 (2.6125ms)
+✔ same seed is byte-identical; different seed differs (1.1574ms)
+✔ certificate clears 120 seeds under <=2-turn + gravity rules (97.574ms)
+✔ certificate pairs are same-face and remove top tiles (0.5583ms)
+✔ relayout balances columns, preserves faces, and is solvable (2.3939ms)
+✔ relayout works for every even remaining count from 2 to 72 (15.1325ms)
+✔ gravity compacts each column and preserves order (0.3016ms)
+✔ createGame starts a 72-tile, 36-pair, 300s hard game (4.0808ms)
+✔ same seed reproduces the same board; daily seed is stable (4.5948ms)
+✔ tick drains time, pause freezes it, resume continues (0.5506ms)
+✔ selecting, deselecting and switching selection (0.663ms)
+✔ matching the first certificate pair scores 100 and compacts columns (2.9202ms)
+✔ full certificate clears the game with capped combo and time bonus (3.9039ms)
+✔ combo expires after the window and resets to zero (0.6859ms)
+✔ hint reveals a legal pair, costs 15, and stops at zero (1.3652ms)
+✔ shuffle preserves faces, costs 20, resets combo and stays solvable (2.1532ms)
+✔ save/restore round-trips and restores paused (1.3379ms)
+✔ deadlock after a legal match triggers an automatic solvable relayout (1.534ms)
+✔ straight connection with no turns (1.708ms)
+✔ one-turn connection between diagonal cells (0.2569ms)
+✔ two-turn connection around a blocked cell (0.2146ms)
+✔ two-turn path exists when one channel is open (0.1494ms)
+✔ paths may use the outer margin with exactly two turns (0.1914ms)
+✔ more than two turns is rejected (0.2549ms)
+✔ occupied endpoints do not block their own path (0.3071ms)
+✔ a fully blocked middle cell rejects a straight path (0.1727ms)
+✔ countTurns counts direction changes (0.1629ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.9486
